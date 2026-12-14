@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Полевые архивы ЕМЦТ. Семь интерактивных сцен о том, как интервью становится архивной карточкой.">
+  <title>Полевые архивы ЕМЦТ</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+</head>
+<body id="top" data-repository-url="" data-contact-url="">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <span class="site-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span>Полевые архивы <strong>ЕМЦТ</strong></span>
+      <span class="masthead-context">Кейс цифрового архива</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="silence" id="silence" aria-labelledby="silence-title">
+      <div class="wrap hero-inner">
+        <h1 id="silence-title"><span class="hero-number">635 <span>ГБ</span></span><span class="hero-line">интервью. Ни одного поискового запроса</span></h1>
+        <div class="window hero-window">
+          <div class="window-head"><span class="icon icon-folder" aria-hidden="true"></span><span>Полевой диск</span></div>
+          <div class="file-scene">
+            <button type="button" class="hero-file js-only" id="open-first-file" aria-haspopup="dialog">
+              <span class="icon icon-file" aria-hidden="true"></span><span>P1011513.jpeg</span>
+            </button>
+            <noscript><span class="hero-file"><span class="icon icon-file" aria-hidden="true"></span><span>P1011513.jpeg</span></span></noscript>
+          </div>
+        </div>
+        <p class="hand-note">Это не фотография. Это интервью.</p>
+      </div>
+    </section>
+
+    <section class="act diagnosis" id="diagnosis" aria-labelledby="diagnosis-title">
+      <div class="wrap split">
+        <div class="act-copy">
+          <p class="act-label">Диагноз</p>
+          <h2 id="diagnosis-title">Папка есть.<br>Архива ещё нет.</h2>
+          <p>Запись лежит на диске, имя собеседника осталось в блокноте, а согласие нужно искать в другой папке. Разложите файлы и посмотрите, что изменится.</p>
+          <p class="instruction js-only" id="sort-help">Перетащите файл или выберите его, затем нажмите на папку.</p>
+        </div>
+        <div>
+          <div class="window explorer" aria-describedby="sort-help">
+            <div class="window-head">
+              <span class="icon icon-folder" aria-hidden="true"></span><span>Полевой диск</span><span class="window-context">Входящие</span>
+              <button type="button" class="text-button window-action js-only" id="sort-control">Пауза</button>
+            </div>
+            <div class="sort-scene" id="sort-scene">
+              <div class="folders js-only" id="folders" aria-label="Папки назначения">
+                <button class="folder-button" type="button" data-folder="Аудио"><span class="icon icon-folder" aria-hidden="true"></span>Аудио</button>
+                <button class="folder-button" type="button" data-folder="Видео"><span class="icon icon-folder" aria-hidden="true"></span>Видео</button>
+                <button class="folder-button" type="button" data-folder="Тексты"><span class="icon icon-folder" aria-hidden="true"></span>Тексты</button>
+                <button class="folder-button" type="button" data-folder="Согласия"><span class="icon icon-folder" aria-hidden="true"></span>Согласия</button>
+                <button class="folder-button" type="button" data-folder="Сопроводительные материалы"><span class="icon icon-folder" aria-hidden="true"></span>Сопроводительные материалы</button>
+              </div>
+              <div class="file-tray js-only" id="file-tray" aria-label="Учебные файлы"></div>
+              <noscript><p class="fallback">Входящая папка собирает аудио, видео, тексты и согласия. Файлы складываются в «Новую папку (2)».</p></noscript>
+            </div>
+            <div class="sort-result" id="sort-result" hidden>
+              <span class="icon icon-folder folder-large" aria-hidden="true"></span>
+              <strong class="new-folder" tabindex="-1">Новая папка (2)</strong>
+              <p>Если вы узнали свою папку — это нормально.</p>
+            </div>
+            <div class="window-foot js-only">
+              <span id="sort-count">Перемещено: 0</span>
+              <button type="button" class="text-button" id="sort-finish">Перейти к итогу</button>
+            </div>
+            <p class="sr-only" id="sort-notice" role="status"></p>
+          </div>
+          <p class="caption">Файлы и персонажи в сценах придуманы по мотивам «Острова сокровищ».</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="act act-tint" id="deadend" aria-labelledby="deadend-title">
+      <div class="wrap split">
+        <div class="act-copy">
+          <p class="act-label">Тупик</p>
+          <h2 id="deadend-title">Каталог<br>экспедиции</h2>
+          <p>Теперь у файлов есть имена, а у интервью — связанные документы. Откройте каталог и попробуйте опубликовать один файл.</p>
+        </div>
+        <div>
+          <div class="window catalog-window">
+            <div class="window-head">
+              <span class="icon icon-folder" aria-hidden="true"></span><span>Полевой диск</span><span class="window-context" id="catalog-context">Новая папка (2)</span>
+              <button type="button" class="text-button window-action js-only" id="catalog-back" hidden>Назад</button>
+            </div>
+            <div class="catalog-entry js-only" id="catalog-entry">
+              <div class="catalog-launch-region">
+                <button type="button" class="catalog-folder" id="catalog-launch">
+                  <span class="icon icon-folder folder-large" aria-hidden="true"></span>
+                  <strong id="catalog-folder-name">Новая папка (2)</strong>
+                  <small id="catalog-folder-action">Переименовать папку</small>
+                </button>
+                <input type="text" class="catalog-rename" id="catalog-rename" aria-label="Название папки" tabindex="-1" readonly hidden>
+              </div>
+            </div>
+            <div class="catalog-body js-only" id="catalog-body" hidden>
+              <div class="catalog-root" id="catalog-root">
+                <button type="button" data-catalog="audio"><span class="icon icon-folder" aria-hidden="true"></span>Интервью</button>
+                <button type="button" data-catalog="consent"><span class="icon icon-folder" aria-hidden="true"></span>Согласия</button>
+                <button type="button" data-catalog="text"><span class="icon icon-folder" aria-hidden="true"></span>Расшифровки</button>
+                <button type="button" data-catalog="photo"><span class="icon icon-folder" aria-hidden="true"></span>Сопроводительные материалы</button>
+                <button type="button" data-catalog="table"><span class="icon icon-table" aria-hidden="true"></span>Список интервью</button>
+              </div>
+              <div id="catalog-contents" hidden></div>
+            </div>
+            <noscript><p class="fallback">В «Каталоге экспедиции» появились интервью, согласия, расшифровки, приложения и таблица. Даже если файл на месте, его выдача зависит от прав, согласий и содержания.</p></noscript>
+            <p class="toast" id="catalog-toast" role="status" hidden></p>
+          </div>
+          <p class="turn-line" id="deadend-line" hidden>Порядок — это не разрешение. Это только начало.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="act" id="pipeline" aria-labelledby="pipeline-title">
+      <div class="wrap">
+        <div class="act-heading">
+          <div><p class="act-label">Механика</p><h2 id="pipeline-title">Решение — это процедура</h2></div>
+          <p>Мы расскажем о своём опыте: из чего она состоит. Соберите пять шагов подготовки интервью к публикации.</p>
+        </div>
+        <div class="window puzzle-window" id="pipeline-window">
+          <div class="window-head">
+            <span class="icon icon-file" aria-hidden="true"></span><span>Подготовка интервью к публикации</span>
+            <button class="text-button window-action js-only" type="button" id="pipeline-reset" hidden>Собрать заново</button>
+          </div>
+          <div class="pipeline-work js-only" id="pipeline-work">
+            <p class="instruction" id="pipeline-help">Перетащите шаг на своё место или выберите шаг, а затем его позицию.</p>
+            <div class="pipeline-pool" id="pipeline-pool" aria-label="Перемешанные шаги"></div>
+            <div class="pipeline-slots" id="pipeline-slots" aria-label="Позиции в порядке обработки">
+              <button type="button" data-position="0" aria-label="Позиция 1">01</button>
+              <button type="button" data-position="1" aria-label="Позиция 2">02</button>
+              <button type="button" data-position="2" aria-label="Позиция 3">03</button>
+              <button type="button" data-position="3" aria-label="Позиция 4">04</button>
+              <button type="button" data-position="4" aria-label="Позиция 5">05</button>
+            </div>
+          </div>
+          <ol class="pipeline-scheme js-only" id="pipeline-scheme" aria-label="Собранная схема" hidden></ol>
+          <noscript><ol class="fallback fallback-list">
+            <li>Транскрибация — аудио становится текстом.</li>
+            <li>Диаризация — разговор разделяется на реплики.</li>
+            <li>Forced alignment — слова привязываются к записи.</li>
+            <li>NER — текст проверяется на упоминания имён, мест и дат.</li>
+            <li>Анонимизация — чувствительные фрагменты закрываются в производных копиях.</li>
+          </ol></noscript>
+          <div class="window-foot js-only">
+            <p id="pipeline-status" role="status">Собрано: 0 из 5</p>
+          </div>
+        </div>
+        <p class="turn-line" id="pipeline-line" hidden>Это не продукт. Это метод, который можно повторить.</p>
+      </div>
+    </section>
+
+    <section class="act act-tint" id="card" aria-labelledby="card-title">
+      <div class="wrap">
+        <div class="act-heading">
+          <div><p class="act-label">Карточка</p><h2 id="card-title">Соберите карточку интервью</h2></div>
+          <p>Выберите одного из персонажей «Острова сокровищ». Посмотрите, как меняется карточка, когда вы добавляете материалы и включаете анонимизацию.</p>
+        </div>
+        <div class="character-tabs js-only" id="character-tabs" role="group" aria-label="Выберите персонажа">
+          <button type="button" data-character="jim" aria-pressed="true">Джим Хокинс</button>
+          <button type="button" data-character="livesey" aria-pressed="false">Доктор Ливси</button>
+          <button type="button" data-character="silver" aria-pressed="false">Джон Сильвер</button>
+          <button type="button" data-character="gunn" aria-pressed="false">Бен Ганн</button>
+        </div>
+        <div class="card-grid js-only" id="card-workspace">
+          <div class="window archive-files">
+            <div class="window-head"><span class="icon icon-folder" aria-hidden="true"></span><span>Файлы персонажа</span></div>
+            <div class="character-info"><strong id="character-name">Джим Хокинс</strong><small id="character-role">12 лет, юнга</small></div>
+            <div class="character-files" id="character-files" aria-label="Файлы для карточки"></div>
+            <p class="caption">Перетащите файл или выберите его и нажмите на подходящий слот.</p>
+          </div>
+          <div class="window interview-window">
+            <div class="window-head"><span class="icon icon-file" aria-hidden="true"></span><span>Карточка интервью № 23-1</span></div>
+            <details class="saved-card" id="saved-card" open>
+              <summary id="saved-summary" hidden><span>Карточка собрана</span><small id="saved-access"></small></summary>
+              <div id="interview-fields" class="interview-fields">
+                <div class="interview-slot" data-slot="audio">
+                  <button type="button" class="slot-action" data-card-target="audio"><strong>Аудио</strong><small>Прикрепить запись</small></button>
+                  <div class="slot-preview" data-card-preview="audio" hidden></div>
+                </div>
+                <div class="interview-slot" data-slot="text">
+                  <button type="button" class="slot-action" data-card-target="text"><strong>Транскрипт</strong><small>Прикрепить расшифровку</small></button>
+                  <div class="slot-preview" data-card-preview="text" hidden></div>
+                </div>
+                <div class="interview-slot" data-slot="consent">
+                  <button type="button" class="slot-action" data-card-target="consent"><strong>Метаданные</strong><small>Прикрепить согласие</small></button>
+                  <div class="slot-preview" data-card-preview="consent" hidden></div>
+                </div>
+                <div class="interview-slot" data-slot="photo">
+                  <button type="button" class="slot-action" data-card-target="photo"><strong>Сопроводительные материалы</strong><small>Прикрепить изображение</small></button>
+                  <div class="slot-preview" data-card-preview="photo" hidden></div>
+                </div>
+                <div class="mask-control" id="mask-control" hidden>
+                  <label><input id="card-mask" type="checkbox" role="switch"> Анонимизировать</label>
+                  <p>Переключатель показывает итог учебной обработки. Проверка прав на фото проводится отдельно.</p>
+                </div>
+              </div>
+            </details>
+            <div class="window-foot"><p id="card-status" role="status">Прикреплено: 0 из 4</p></div>
+          </div>
+        </div>
+        <noscript><p class="fallback">Карточка объединяет аудио, транскрипт, метаданные и приложения. В учебной записи Сильвера согласие отсутствует, поэтому её публикация закрыта и после маскирования.</p></noscript>
+        <p class="turn-line" id="card-line" hidden>Одна карточка. Три типа данных. Один уровень доступа.</p>
+      </div>
+    </section>
+
+    <section class="act" id="honesty" aria-labelledby="honesty-title">
+      <div class="wrap split">
+        <div class="act-copy">
+          <p class="act-label">Честность</p>
+          <h2 id="honesty-title">Как не стать пиратом</h2>
+          <p>Анонимизация не заменяет согласие — она лишь снижает риск. У Сильвера поле подписи всё ещё пустое.</p>
+        </div>
+        <div>
+          <div class="window consent-window">
+            <div class="window-head"><span class="icon icon-file" aria-hidden="true"></span><span>Карточка Джона Сильвера</span></div>
+            <div class="consent-layout">
+              <details id="consent-documents" class="consent-documents">
+                <summary>Согласие: запрошено</summary>
+                <ul class="document-list" id="document-list">
+                  <li><button type="button" data-document="metadata" aria-pressed="false"><span class="icon icon-table" aria-hidden="true"></span>Шаблон_метаданных.xlsx</button></li>
+                  <li><button type="button" data-document="guide" aria-pressed="false"><span class="icon icon-file" aria-hidden="true"></span>Руководство_по_выгрузке.pdf</button></li>
+                  <li><button type="button" data-document="access" aria-pressed="false"><span class="icon icon-file" aria-hidden="true"></span>Регламент_доступа.pdf</button></li>
+                  <li><button type="button" data-document="consent" aria-pressed="false"><span class="icon icon-file" aria-hidden="true"></span>Формы_согласий.docx</button></li>
+                  <li><button type="button" data-document="commitment" aria-pressed="false"><span class="icon icon-file" aria-hidden="true"></span>Обязательство_исследователя.docx</button></li>
+                </ul>
+                <noscript><p class="caption">Шаблон описывает поля карточки. Руководство посвящено выгрузке, регламент — режимам доступа, формы — согласию и обязательствам исследователя.</p></noscript>
+                <p class="document-preview" id="document-preview" role="status" hidden></p>
+              </details>
+              <div class="signature"><span>Подпись</span><span class="signature-box" role="img" aria-label="Поле подписи пустое"></span></div>
+            </div>
+          </div>
+          <p class="turn-line">Анонимизация не заменяет согласие. Согласие — отдельная процедура.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="act" id="chest" aria-labelledby="chest-title">
+      <div class="wrap">
+        <div class="act-heading">
+          <div><p class="act-label">Сундук с сокровищами</p><h2 id="chest-title">Сундук закрыт</h2></div>
+          <p>Код — из трёх частей. Мы не пираты, но код придётся подобрать. Откройте файлы с подсказками.</p>
+        </div>
+        <div class="window chest-window js-only">
+          <div class="window-head"><span class="icon icon-folder" aria-hidden="true"></span><span>Остров сокровищ</span><span class="window-context" id="chest-state">Закрыто</span></div>
+          <div class="chest-grid">
+            <ul class="clue-list" aria-label="Файлы с подсказками">
+              <li><button type="button" data-clue="0" aria-haspopup="dialog"><span class="icon icon-file" aria-hidden="true"></span><span><small>Подсказка 1</small><strong>карта_острова.jpg</strong></span></button></li>
+              <li><button type="button" data-clue="1" aria-haspopup="dialog"><span class="icon icon-file" aria-hidden="true"></span><span><small>Подсказка 2</small><strong>попугай_крик.mp3</strong></span></button></li>
+              <li><button type="button" data-clue="2" aria-haspopup="dialog"><span class="icon icon-file" aria-hidden="true"></span><span><small>Подсказка 3</small><strong>Согласие_Сильвер_НЕТ.pdf</strong></span></button></li>
+            </ul>
+            <div class="treasure">
+              <div class="chest-illustration" id="chest-illustration" aria-hidden="true"><span class="chest-lid"></span><span class="chest-base"></span><span class="chest-lock"></span></div>
+              <form id="chest-code" novalidate>
+                <fieldset>
+                  <legend>Кодовый замок</legend>
+                  <div class="code-row">
+                    <input type="text" maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Первая часть кода" placeholder="1">
+                    <input type="text" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Вторая часть кода" placeholder="2">
+                    <input type="text" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Третья часть кода" placeholder="3">
+                    <button class="primary-button" type="submit">Открыть</button>
+                  </div>
+                </fieldset>
+                <p class="code-message" id="code-message" role="status"></p>
+              </form>
+            </div>
+          </div>
+          <div class="chest-prize" id="chest-prize" hidden>
+            <div class="silver-note">
+              <span class="black-spot" aria-hidden="true"></span>
+              <div><small>Записка_Сильвера.txt</small><p tabindex="-1" id="silver-note-text">Здесь был Джон Сильвер. Пакет будет готов в марте. А пока — вот вам шаблон метаданных.</p></div>
+            </div>
+            <a class="reward-file" href="./downloads/metadata.xlsx" download="Шаблон_метаданных.xlsx"><span class="icon icon-table" aria-hidden="true"></span><span><strong>Шаблон_метаданных.xlsx</strong><small>Скачать</small></span></a>
+            <p class="chest-open-line">Всё открыто. <a id="repository-link" href="#chest" hidden>Репозиторий проекта</a><span id="repository-pending">Ссылка на репозиторий появится после публикации.</span></p>
+          </div>
+        </div>
+        <noscript><p class="fallback">Для открытия сундука включите JavaScript. <a href="./downloads/metadata.xlsx" download="Шаблон_метаданных.xlsx">Скачать шаблон метаданных</a>.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><strong>Полевые архивы ЕМЦТ</strong><p>Денис Брель, Владимир Кретов, Екатерина Кулятина, Елена Фоменко</p></div>
+      <div class="footer-actions"><a id="project-contact" href="#top" hidden>Связаться с командой</a><a href="#top">К началу</a></div>
+    </div>
+  </footer>
+
+  <dialog id="system-dialog" class="system-dialog" aria-labelledby="system-title" aria-describedby="system-message">
+    <div class="dialog-titlebar"><span class="icon icon-file" aria-hidden="true"></span><strong id="system-title"></strong></div>
+    <div class="dialog-body"><span class="dialog-symbol" id="system-symbol" aria-hidden="true"></span><p id="system-message"></p></div>
+    <div class="dialog-actions" id="system-actions"></div>
+  </dialog>
+</body>
+</html>
